@@ -1,0 +1,132 @@
+[
+    {
+      "id": 1,
+      "title": "Complete JavaScript Development Bootcamp",
+      "description": "Master JavaScript from basics to advanced concepts including ES6+, DOM manipulation, async programming, and modern frameworks.",
+      "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=500&h=300&fit=crop",
+      "creator": "Sarah Johnson",
+      "price": 89.99,
+      "rating": 4.8,
+      "students": 15420
+    },
+    {
+      "id": 2,
+      "title": "React.js Complete Guide 2024",
+      "description": "Learn React from scratch including hooks, context, routing, state management with Redux, and best practices for building scalable applications.",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=500&h=300&fit=crop",
+      "creator": "Mike Chen",
+      "price": 119.99,
+      "rating": 4.9,
+      "students": 8932
+    },
+    {
+      "id": 3,
+      "title": "Python Data Science & Machine Learning",
+      "description": "Complete Python course covering NumPy, Pandas, Matplotlib, Scikit-learn, and machine learning algorithms for real-world projects.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
+      "creator": "Dr. Emily Rodriguez",
+      "price": 149.99,
+      "rating": 4.7,
+      "students": 22875
+    },
+    {
+      "id": 4,
+      "title": "Full-Stack Web Development with Node.js",
+      "description": "Build complete web applications using Node.js, Express, MongoDB, and Vue.js. Learn authentication, APIs, and deployment.",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&h=300&fit=crop",
+      "creator": "Alex Thompson",
+      "price": 179.99,
+      "rating": 4.6,
+      "students": 12340
+    },
+    {
+      "id": 5,
+      "title": "UI/UX Design Masterclass",
+      "description": "Learn modern design principles, user research, wireframing, prototyping with Figma, and creating user-centered digital experiences.",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=300&fit=crop",
+      "creator": "Jessica Park",
+      "price": 129.99,
+      "rating": 4.8,
+      "students": 15680
+    },
+    {
+      "id": 6,
+      "title": "Mobile App Development with React Native",
+      "description": "Create cross-platform mobile apps using React Native, including navigation, APIs integration, state management, and app store deployment.",
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&h=300&fit=crop",
+      "creator": "David Kim",
+      "price": 159.99,
+      "rating": 4.5,
+      "students": 9876
+    },
+    {
+      "id": 7,
+      "title": "Docker & Kubernetes DevOps Course",
+      "description": "Master containerization with Docker and orchestration with Kubernetes. Learn CI/CD, microservices, and cloud deployment strategies.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500&h=300&fit=crop",
+      "creator": "Robert Wilson",
+      "price": 199.99,
+      "rating": 4.9,
+      "students": 7654
+    },
+    {
+      "id": 8,
+      "title": "Blockchain & Smart Contract Development",
+      "description": "Learn blockchain fundamentals, Ethereum development, Solidity programming, DeFi protocols, and NFT marketplace creation.",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=500&h=300&fit=crop",
+      "creator": "Amanda Martinez",
+      "price": 249.99,
+      "rating": 4.4,
+      "students": 5432
+    },
+    {
+      "id": 9,
+      "title": "Cybersecurity Fundamentals & Ethical Hacking",
+      "description": "Comprehensive cybersecurity course covering network security, penetration testing, vulnerability assessment, and ethical hacking techniques.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&h=300&fit=crop",
+      "creator": "Kevin O'Brien",
+      "price": 189.99,
+      "rating": 4.7,
+      "students": 11890
+    },
+    {
+      "id": 10,
+      "title": "AWS Cloud Computing & Solutions Architect",
+      "description": "Complete AWS course covering EC2, S3, Lambda, RDS, CloudFormation, and preparation for AWS Solutions Architect certification.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
+      "creator": "Lisa Anderson",
+      "price": 229.99,
+      "rating": 4.8,
+      "students": 14200
+    },
+    {
+      "id": 11,
+      "title": "Machine Learning with TensorFlow & PyTorch",
+      "description": "Advanced machine learning course covering neural networks, deep learning, computer vision, and NLP using TensorFlow and PyTorch frameworks.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500&h=300&fit=crop",
+      "creator": "Dr. James Lee",
+      "price": 279.99,
+      "rating": 4.9,
+      "students": 8734
+    },
+    {
+      "id": 12,
+      "title": "iOS App Development with SwiftUI",
+      "description": "Learn iOS development using SwiftUI framework. Build iPhone and iPad apps, integrate APIs, handle app store submission process.",
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&h=300&fit=crop",
+      "creator": "Maria Garcia",
+      "price": 169.99,
+      "rating": 4.6,
+      "students": 10234
+    },
+    {
+      "id": 13,
+      "title": "Database Design & SQL Mastery",
+      "description": "Master database design principles, SQL queries, optimization, NoSQL databases, and data modeling for scalable applications.",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&h=300&fit=crop",
+      "creator": "Brian O'Connor",
+      "price": 99.99,
+      "rating": 4.5,
+      "students": 18765
+    }
+  ]
