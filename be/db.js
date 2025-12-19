@@ -2,7 +2,7 @@ const mongoose = require("mongoose")
 const ObjectId= mongoose.Types.ObjectId
 const Schema = mongoose.Schema
 
-mongoose.connect("mongodb+srv://mawiyamanzar:8750688779@cluster1.lqstsqr.mongodb.net/")
+mongoose.connect("")
 
 
 const userSchema = Schema({
